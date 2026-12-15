@@ -1,4 +1,4 @@
-# Exam Schedule App (Распоред за испити - [број на индекс])
+# Exam Schedule App (Распоред за испити - 231123)
 
 A Flutter mobile application built for **Laboratory Exercise 1** that displays a chronological list of university exams and a detailed view.
 
