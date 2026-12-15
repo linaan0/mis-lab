@@ -1,17 +1,22 @@
-# flutter_application_1
+# Exam Schedule App (Распоред за испити - [број на индекс])
 
-A new Flutter project.
+A Flutter mobile application built for **Laboratory Exercise 1** that displays a chronological list of university exams and a detailed view.
 
-## Getting Started
 
-This project is a starting point for a Flutter application.
+## Project Structure
 
-A few resources to get you started if this is your first Flutter project:
+```text
+lib/
+├── models/
+│   └── exam.dart          # Exam data model (subject name, DateTime, rooms list)
+├── screens/               # Home screen (exam list) and detail screen
+├── theme/                 # Application theme
+├── widgets/               # Reusable UI components (exam cards, total badge, etc.)
+└── main.dart              # Application entry point
+```
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## Screenshots
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+| Home Screen (Exam List) | Exam Details Screen (Passed) | Exam Details Screen (Future) |
+| :---: | :---: | :---: |
+| <img src="screenshots/home.jpg" alt="Home Screen" width="300"/> | <img src="screenshots/passed.jpg" alt="Exam Details Screen - Passed" width="300"/> | <img src="screenshots/future.jpg" alt="Exam Details Screen - Future" width="300"/> |
